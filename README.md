@@ -1,2 +1,2 @@
 # prototype-ros-2026
-temp
+Repository for the prototype rover for 2027 Lunabotics Competition
